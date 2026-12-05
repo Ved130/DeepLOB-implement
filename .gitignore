@@ -1,0 +1,5 @@
+.venv/
+__pycache__/
+*.pyc
+# FI-2010 data is too large for GitHub; see README for the download
+data/

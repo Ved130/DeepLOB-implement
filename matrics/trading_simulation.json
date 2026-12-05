@@ -1,0 +1,437 @@
+{
+ "note": "FI-2010 test days 8-10, mid-price trades, mu=1, 5-event delay, no costs; prices in DecPre units",
+ "results": {
+  "10": {
+   "stock_days": [
+    {
+     "day": "Day 8",
+     "stock": "Stock 1",
+     "n_trades": 744,
+     "profit": 0.001650094985961914,
+     "profit_per_trade": 2.217869604787519e-06,
+     "t_stat": 0.34683826942463725,
+     "win_rate": 0.33064516129032256
+    },
+    {
+     "day": "Day 8",
+     "stock": "Stock 2",
+     "n_trades": 790,
+     "profit": 0.0026502609252929688,
+     "profit_per_trade": 3.3547606649278086e-06,
+     "t_stat": 0.9888833555638649,
+     "win_rate": 0.2708860759493671
+    },
+    {
+     "day": "Day 8",
+     "stock": "Stock 3",
+     "n_trades": 741,
+     "profit": 0.004699677228927612,
+     "profit_per_trade": 6.342344438498802e-06,
+     "t_stat": 1.8378507454332302,
+     "win_rate": 0.2766531713900135
+    },
+    {
+     "day": "Day 8",
+     "stock": "Stock 4",
+     "n_trades": 902,
+     "profit": 0.007099837064743042,
+     "profit_per_trade": 7.87121625802998e-06,
+     "t_stat": 2.612194867411113,
+     "win_rate": 0.29046563192904656
+    },
+    {
+     "day": "Day 8",
+     "stock": "Stock 5",
+     "n_trades": 2104,
+     "profit": 0.006649881601333618,
+     "profit_per_trade": 3.16059011470229e-06,
+     "t_stat": 1.1010145612941633,
+     "win_rate": 0.2656844106463878
+    },
+    {
+     "day": "Day 9",
+     "stock": "Stock 1",
+     "n_trades": 508,
+     "profit": 5.075335502624512e-05,
+     "profit_per_trade": 9.990817918552188e-08,
+     "t_stat": 0.013854960525110106,
+     "win_rate": 0.328740157480315
+    },
+    {
+     "day": "Day 9",
+     "stock": "Stock 2",
+     "n_trades": 1016,
+     "profit": 0.005649954080581665,
+     "profit_per_trade": 5.5609784257693556e-06,
+     "t_stat": 1.8770769879792815,
+     "win_rate": 0.28838582677165353
+    },
+    {
+     "day": "Day 9",
+     "stock": "Stock 3",
+     "n_trades": 1143,
+     "profit": 0.0023497045040130615,
+     "profit_per_trade": 2.0557344742021537e-06,
+     "t_stat": 0.8394674535595756,
+     "win_rate": 0.2668416447944007
+    },
+    {
+     "day": "Day 9",
+     "stock": "Stock 4",
+     "n_trades": 850,
+     "profit": 0.0034499019384384155,
+     "profit_per_trade": 4.058708162868724e-06,
+     "t_stat": 1.2710310262127242,
+     "win_rate": 0.24235294117647058
+    },
+    {
+     "day": "Day 9",
+     "stock": "Stock 5",
+     "n_trades": 1891,
+     "profit": 0.02054983377456665,
+     "profit_per_trade": 1.0867178093372106e-05,
+     "t_stat": 3.3382933384391924,
+     "win_rate": 0.2855631940772078
+    },
+    {
+     "day": "Day 10",
+     "stock": "Stock 1",
+     "n_trades": 489,
+     "profit": -0.0018999576568603516,
+     "profit_per_trade": -3.885393981309513e-06,
+     "t_stat": -0.5437873054232996,
+     "win_rate": 0.29243353783231085
+    },
+    {
+     "day": "Day 10",
+     "stock": "Stock 2",
+     "n_trades": 630,
+     "profit": 0.001249745488166809,
+     "profit_per_trade": 1.983722997090173e-06,
+     "t_stat": 0.6004567231716578,
+     "win_rate": 0.25555555555555554
+    },
+    {
+     "day": "Day 10",
+     "stock": "Stock 3",
+     "n_trades": 737,
+     "profit": -0.0016002357006072998,
+     "profit_per_trade": -2.171283175857937e-06,
+     "t_stat": -0.7164814256681913,
+     "win_rate": 0.26051560379918587
+    },
+    {
+     "day": "Day 10",
+     "stock": "Stock 4",
+     "n_trades": 567,
+     "profit": 0.0018999278545379639,
+     "profit_per_trade": 3.3508427769628993e-06,
+     "t_stat": 0.9399329141885795,
+     "win_rate": 0.26102292768959434
+    },
+    {
+     "day": "Day 10",
+     "stock": "Stock 5",
+     "n_trades": 1294,
+     "profit": 0.005000174045562744,
+     "profit_per_trade": 3.86412213722005e-06,
+     "t_stat": 1.0579461954444993,
+     "win_rate": 0.2828438948995363
+    }
+   ],
+   "total_profit": 0.05944955348968506,
+   "n_trades": 14406,
+   "mean_profit_per_trade": 4.12672174716681e-06,
+   "t_stat_all_trades": 4.164945831444852,
+   "win_rate": 0.27814799389143413
+  },
+  "20": {
+   "stock_days": [
+    {
+     "day": "Day 8",
+     "stock": "Stock 1",
+     "n_trades": 769,
+     "profit": 0.006949722766876221,
+     "profit_per_trade": 9.037350802179741e-06,
+     "t_stat": 1.3816030136442419,
+     "win_rate": 0.31859557867360205
+    },
+    {
+     "day": "Day 8",
+     "stock": "Stock 2",
+     "n_trades": 833,
+     "profit": 0.004450172185897827,
+     "profit_per_trade": 5.3423435605015936e-06,
+     "t_stat": 1.6246798822507154,
+     "win_rate": 0.2809123649459784
+    },
+    {
+     "day": "Day 8",
+     "stock": "Stock 3",
+     "n_trades": 763,
+     "profit": 0.005600035190582275,
+     "profit_per_trade": 7.3394956626242145e-06,
+     "t_stat": 2.190199462435242,
+     "win_rate": 0.28440366972477066
+    },
+    {
+     "day": "Day 8",
+     "stock": "Stock 4",
+     "n_trades": 969,
+     "profit": 0.009199932217597961,
+     "profit_per_trade": 9.49425409452834e-06,
+     "t_stat": 3.4120301934752417,
+     "win_rate": 0.2899896800825593
+    },
+    {
+     "day": "Day 8",
+     "stock": "Stock 5",
+     "n_trades": 2203,
+     "profit": 0.007249742746353149,
+     "profit_per_trade": 3.2908500891298906e-06,
+     "t_stat": 1.1681556414974512,
+     "win_rate": 0.2705401724920563
+    },
+    {
+     "day": "Day 9",
+     "stock": "Stock 1",
+     "n_trades": 537,
+     "profit": 0.002450495958328247,
+     "profit_per_trade": 4.563307184968803e-06,
+     "t_stat": 0.6567490202569224,
+     "win_rate": 0.3054003724394786
+    },
+    {
+     "day": "Day 9",
+     "stock": "Stock 2",
+     "n_trades": 1076,
+     "profit": 0.007249742746353149,
+     "profit_per_trade": 6.737679132298466e-06,
+     "t_stat": 2.331648957418425,
+     "win_rate": 0.27973977695167285
+    },
+    {
+     "day": "Day 9",
+     "stock": "Stock 3",
+     "n_trades": 1195,
+     "profit": 0.004149734973907471,
+     "profit_per_trade": 3.4725815681234064e-06,
+     "t_stat": 1.4513623369105597,
+     "win_rate": 0.2619246861924686
+    },
+    {
+     "day": "Day 9",
+     "stock": "Stock 4",
+     "n_trades": 902,
+     "profit": 0.0066499263048172,
+     "profit_per_trade": 7.3724238412607535e-06,
+     "t_stat": 2.46606107079548,
+     "win_rate": 0.26496674057649666
+    },
+    {
+     "day": "Day 9",
+     "stock": "Stock 5",
+     "n_trades": 2053,
+     "profit": 0.01705092191696167,
+     "profit_per_trade": 8.30536868824241e-06,
+     "t_stat": 2.7140386826004157,
+     "win_rate": 0.2742328300048709
+    },
+    {
+     "day": "Day 10",
+     "stock": "Stock 1",
+     "n_trades": 481,
+     "profit": 0.0051999688148498535,
+     "profit_per_trade": 1.0810745976818823e-05,
+     "t_stat": 1.5322189502873345,
+     "win_rate": 0.2993762993762994
+    },
+    {
+     "day": "Day 10",
+     "stock": "Stock 2",
+     "n_trades": 657,
+     "profit": 0.0030498653650283813,
+     "profit_per_trade": 4.642108622569835e-06,
+     "t_stat": 1.4165635226173587,
+     "win_rate": 0.2648401826484018
+    },
+    {
+     "day": "Day 10",
+     "stock": "Stock 3",
+     "n_trades": 765,
+     "profit": -0.00030028820037841797,
+     "profit_per_trade": -3.925335952659058e-07,
+     "t_stat": -0.13347415632523432,
+     "win_rate": 0.2522875816993464
+    },
+    {
+     "day": "Day 10",
+     "stock": "Stock 4",
+     "n_trades": 591,
+     "profit": 0.0032998621463775635,
+     "profit_per_trade": 5.583523090317366e-06,
+     "t_stat": 1.6380064047907243,
+     "win_rate": 0.2673434856175973
+    },
+    {
+     "day": "Day 10",
+     "stock": "Stock 5",
+     "n_trades": 1318,
+     "profit": 0.016199171543121338,
+     "profit_per_trade": 1.229072195987962e-05,
+     "t_stat": 3.2977760394597233,
+     "win_rate": 0.2883156297420334
+    }
+   ],
+   "total_profit": 0.09844900667667389,
+   "n_trades": 15112,
+   "mean_profit_per_trade": 6.514624581569209e-06,
+   "t_stat_all_trades": 6.745692405843026,
+   "win_rate": 0.27805717310746425
+  },
+  "50": {
+   "stock_days": [
+    {
+     "day": "Day 8",
+     "stock": "Stock 1",
+     "n_trades": 422,
+     "profit": 0.016800642013549805,
+     "profit_per_trade": 3.981194789940712e-05,
+     "t_stat": 3.4128434868008553,
+     "win_rate": 0.4028436018957346
+    },
+    {
+     "day": "Day 8",
+     "stock": "Stock 2",
+     "n_trades": 726,
+     "profit": 0.004950016736984253,
+     "profit_per_trade": 6.818204871879136e-06,
+     "t_stat": 1.8284796173761977,
+     "win_rate": 0.2741046831955923
+    },
+    {
+     "day": "Day 8",
+     "stock": "Stock 3",
+     "n_trades": 744,
+     "profit": 0.005149409174919128,
+     "profit_per_trade": 6.921248891020334e-06,
+     "t_stat": 2.0498913781479993,
+     "win_rate": 0.3077956989247312
+    },
+    {
+     "day": "Day 8",
+     "stock": "Stock 4",
+     "n_trades": 892,
+     "profit": 0.0067002177238464355,
+     "profit_per_trade": 7.511454847361475e-06,
+     "t_stat": 2.466721659685235,
+     "win_rate": 0.28475336322869954
+    },
+    {
+     "day": "Day 8",
+     "stock": "Stock 5",
+     "n_trades": 2072,
+     "profit": 0.03014996647834778,
+     "profit_per_trade": 1.4551142122754719e-05,
+     "t_stat": 4.700967576257544,
+     "win_rate": 0.29874517374517373
+    },
+    {
+     "day": "Day 9",
+     "stock": "Stock 1",
+     "n_trades": 275,
+     "profit": 0.009650260210037231,
+     "profit_per_trade": 3.5091855309226297e-05,
+     "t_stat": 2.207056362487267,
+     "win_rate": 0.3490909090909091
+    },
+    {
+     "day": "Day 9",
+     "stock": "Stock 2",
+     "n_trades": 959,
+     "profit": 0.003699690103530884,
+     "profit_per_trade": 3.857862464578607e-06,
+     "t_stat": 1.23840460811472,
+     "win_rate": 0.278415015641293
+    },
+    {
+     "day": "Day 9",
+     "stock": "Stock 3",
+     "n_trades": 1030,
+     "profit": 0.008100003004074097,
+     "profit_per_trade": 7.864080586479706e-06,
+     "t_stat": 2.879287844808755,
+     "win_rate": 0.3058252427184466
+    },
+    {
+     "day": "Day 9",
+     "stock": "Stock 4",
+     "n_trades": 823,
+     "profit": 0.0061499327421188354,
+     "profit_per_trade": 7.4725792735344294e-06,
+     "t_stat": 2.257622654391664,
+     "win_rate": 0.2624544349939247
+    },
+    {
+     "day": "Day 9",
+     "stock": "Stock 5",
+     "n_trades": 1944,
+     "profit": 0.022450268268585205,
+     "profit_per_trade": 1.1548491907708438e-05,
+     "t_stat": 3.6154655737529136,
+     "win_rate": 0.28189300411522633
+    },
+    {
+     "day": "Day 10",
+     "stock": "Stock 1",
+     "n_trades": 292,
+     "profit": 0.0037999749183654785,
+     "profit_per_trade": 1.3013612734128351e-05,
+     "t_stat": 1.173450934696411,
+     "win_rate": 0.3356164383561644
+    },
+    {
+     "day": "Day 10",
+     "stock": "Stock 2",
+     "n_trades": 568,
+     "profit": 0.003949835896492004,
+     "profit_per_trade": 6.953936437485923e-06,
+     "t_stat": 1.8655099883290946,
+     "win_rate": 0.31161971830985913
+    },
+    {
+     "day": "Day 10",
+     "stock": "Stock 3",
+     "n_trades": 685,
+     "profit": -0.00010022521018981934,
+     "profit_per_trade": -1.4631417545959028e-07,
+     "t_stat": -0.043730611908239306,
+     "win_rate": 0.27883211678832115
+    },
+    {
+     "day": "Day 10",
+     "stock": "Stock 4",
+     "n_trades": 544,
+     "profit": 0.0024001598358154297,
+     "profit_per_trade": 4.4120585217195395e-06,
+     "t_stat": 1.1894307973821903,
+     "win_rate": 0.27205882352941174
+    },
+    {
+     "day": "Day 10",
+     "stock": "Stock 5",
+     "n_trades": 1413,
+     "profit": 0.02049940824508667,
+     "profit_per_trade": 1.4507719918674218e-05,
+     "t_stat": 4.108501146918452,
+     "win_rate": 0.26610049539985847
+    }
+   ],
+   "total_profit": 0.14434956014156342,
+   "n_trades": 13389,
+   "mean_profit_per_trade": 1.078120547774766e-05,
+   "t_stat_all_trades": 9.77640727848708,
+   "win_rate": 0.29150795429083576
+  }
+ }
+}

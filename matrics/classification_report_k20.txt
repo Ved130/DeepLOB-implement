@@ -1,0 +1,11 @@
+DeepLOB FI-2010 Setup 2, horizon k=20
+
+              precision    recall  f1-score   support
+
+          Up     0.6914    0.4576    0.5507     27001
+  Stationary     0.7691    0.9330    0.8431     85904
+        Down     0.7033    0.4470    0.5466     25197
+
+    accuracy                         0.7514    138102
+   macro avg     0.7212    0.6125    0.6468    138102
+weighted avg     0.7419    0.7514    0.7319    138102
